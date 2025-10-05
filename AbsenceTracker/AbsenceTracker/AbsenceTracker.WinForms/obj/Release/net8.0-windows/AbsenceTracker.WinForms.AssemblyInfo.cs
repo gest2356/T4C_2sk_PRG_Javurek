@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AbsenceTracker.WinForms")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c4239189e131eb7bf89a4fa32bc4c9cf8812846")]
 [assembly: System.Reflection.AssemblyProductAttribute("AbsenceTracker.WinForms")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AbsenceTracker.WinForms")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

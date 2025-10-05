@@ -73,9 +73,9 @@
               "Title": "StatsForm.cs",
               "DocumentMoniker": "C:\\Users\\vojta\\source\\repos\\gest2356\\T4C_2sk_PRG_Javurek\\AbsenceTracker\\AbsenceTracker\\AbsenceTracker.WinForms\\StatsForm.cs",
               "RelativeDocumentMoniker": "AbsenceTracker.WinForms\\StatsForm.cs",
-              "ToolTip": "C:\\Users\\vojta\\source\\repos\\gest2356\\T4C_2sk_PRG_Javurek\\AbsenceTracker\\AbsenceTracker\\AbsenceTracker.WinForms\\StatsForm.cs",
-              "RelativeToolTip": "AbsenceTracker.WinForms\\StatsForm.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAUwEUAAABsAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\vojta\\source\\repos\\gest2356\\T4C_2sk_PRG_Javurek\\AbsenceTracker\\AbsenceTracker\\AbsenceTracker.WinForms\\StatsForm.cs*",
+              "RelativeToolTip": "AbsenceTracker.WinForms\\StatsForm.cs*",
+              "ViewState": "AgIAADkAAAAAAAAAAAASwCkAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-22T08:16:35.346Z",
               "EditorCaption": ""
@@ -102,8 +102,7 @@
               "RelativeToolTip": "AbsenceTracker.WinForms\\AbsanceEntryCSVInporter.cs",
               "ViewState": "AgIAAAcAAAAAAAAAAAAIwBEAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-15T08:20:03.855Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-15T08:20:03.855Z"
             },
             {
               "$type": "Document",

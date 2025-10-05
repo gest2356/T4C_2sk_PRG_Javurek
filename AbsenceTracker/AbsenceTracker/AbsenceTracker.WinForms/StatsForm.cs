@@ -28,9 +28,45 @@ namespace AbsenceTracker.WinForms
             Graphics g = e.Graphics;
 
 
+            var groups = Entries.GroupBy(x => x.Subject).OrderByDescending(g => g.Sum(x => x.HourAmount)).ToList();
+            //var groupsOrderd = groups.OrderBy(s => s.)
 
 
+            int barWidth = 20;
+            int SpaceBerweenBars = 20;
+            int startX = 100;
+            int startY = 500;
+            int grafHight = 400;
+            int grafWidth = 600;
+            int maxHours = groups.Max(g => g.Sum(x => x.HourAmount));
+            int fontPadding = 15;
 
+            int hightPerUnit = (int)Math.Round((double)grafHight / maxHours);
+
+            g.TranslateTransform(startX, startY);
+
+            g.DrawLine(Pens.Black, 0,0,0 , grafHight * -1);
+
+            g.DrawLine(Pens.Black, 0,0,grafWidth,0);
+
+
+            int BarStart = 0;
+            foreach (var group in groups)
+            {
+                string subject = group.Key;
+                int hours = group.Sum(x => x.HourAmount);
+
+                int barHight = hours * hightPerUnit;
+
+                BarStart += SpaceBerweenBars;
+
+                g.FillRectangle(Brushes.MintCream, BarStart, barHight * -1, barWidth, barHight);
+
+                g.DrawString($"{subject}", SystemFonts.MenuFont, Brushes.Black, BarStart, 20);
+
+                g.DrawString($"{hours}", SystemFonts.MenuFont, Brushes.Black, BarStart, (barHight * -1) - fontPadding);
+                BarStart += barWidth;
+            }
 
 
 

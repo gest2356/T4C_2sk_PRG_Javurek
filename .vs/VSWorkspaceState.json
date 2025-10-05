@@ -1,6 +1,9 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\AbsenceTracker",
+    "\\AbsenceTracker\\AbsenceTracker"
   ],
+  "SelectedNode": "\\AbsenceTracker\\AbsenceTracker\\AbsenceTracker.sln",
   "PreviewInSolutionExplorer": false
 }

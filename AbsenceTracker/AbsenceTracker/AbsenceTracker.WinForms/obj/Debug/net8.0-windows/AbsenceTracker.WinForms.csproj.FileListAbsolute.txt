@@ -36,3 +36,4 @@ C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceT
 C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.pdb
 C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.genruntimeconfig.cache
 C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\ref\AbsenceTracker.WinForms.dll
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.sourcelink.json
