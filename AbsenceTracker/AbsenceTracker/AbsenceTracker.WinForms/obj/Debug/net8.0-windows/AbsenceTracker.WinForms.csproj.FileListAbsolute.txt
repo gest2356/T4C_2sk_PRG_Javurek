@@ -1,0 +1,38 @@
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.exe
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.deps.json
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.runtimeconfig.json
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.dll
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.pdb
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AbsanceMainForm.resources
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.csproj.GenerateResource.cache
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AssemblyInfoInputs.cache
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AssemblyInfo.cs
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.csproj.CoreCompileInputs.cache
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.dll
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\refint\AbsenceTracker.WinForms.dll
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.pdb
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.genruntimeconfig.cache
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\ref\AbsenceTracker.WinForms.dll
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.CreateAbsanceForm.resources
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.StatsForm.resources
+X:\4. Ročník\PRG\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.Resource1.resources
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.exe
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.deps.json
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.runtimeconfig.json
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.dll
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\bin\Debug\net8.0-windows\AbsenceTracker.WinForms.pdb
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AbsanceMainForm.resources
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.CreateAbsanceForm.resources
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.Resource1.resources
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.StatsForm.resources
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.csproj.GenerateResource.cache
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AssemblyInfoInputs.cache
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.AssemblyInfo.cs
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.csproj.CoreCompileInputs.cache
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.dll
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\refint\AbsenceTracker.WinForms.dll
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.pdb
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\AbsenceTracker.WinForms.genruntimeconfig.cache
+C:\Users\vojta\source\repos\gest2356\T4C_2sk_PRG_Javurek\AbsenceTracker\AbsenceTracker\AbsenceTracker.WinForms\obj\Debug\net8.0-windows\ref\AbsenceTracker.WinForms.dll

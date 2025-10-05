@@ -1,0 +1,16 @@
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\bin\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.exe
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\bin\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.deps.json
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\bin\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.runtimeconfig.json
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\bin\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.dll
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\bin\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.pdb
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický_grafický_formulář.Form1.resources
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.csproj.GenerateResource.cache
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.GeneratedMSBuildEditorConfig.editorconfig
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.AssemblyInfoInputs.cache
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.AssemblyInfo.cs
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.csproj.CoreCompileInputs.cache
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.dll
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\refint\WinFormsApp_Epický grafický formulář.dll
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.pdb
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\WinFormsApp_Epický grafický formulář.genruntimeconfig.cache
+X:\4. Ročník\PRG\AbsenceTracker\WinFormsApp_Epický grafický formulář\WinFormsApp_Epický grafický formulář\obj\Debug\net8.0-windows\ref\WinFormsApp_Epický grafický formulář.dll

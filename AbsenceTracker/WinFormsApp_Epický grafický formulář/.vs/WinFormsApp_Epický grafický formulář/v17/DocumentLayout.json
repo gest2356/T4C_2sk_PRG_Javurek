@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "X:\\4. Ro\u010Dn\u00EDk\\PRG\\AbsenceTracker\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5E8D43-5E51-445C-A1C1-49935F7B8804}|WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159.csproj|x:\\4. ro\u010Dn\u00EDk\\prg\\absencetracker\\winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA5E8D43-5E51-445C-A1C1-49935F7B8804}|WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159.csproj|solutionrelative:winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA5E8D43-5E51-445C-A1C1-49935F7B8804}|WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159.csproj|x:\\4. ro\u010Dn\u00EDk\\prg\\absencetracker\\winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BA5E8D43-5E51-445C-A1C1-49935F7B8804}|WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159.csproj|solutionrelative:winformsapp_epick\u00FD grafick\u00FD formul\u00E1\u0159\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "X:\\4. Ro\u010Dn\u00EDk\\PRG\\AbsenceTracker\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "ToolTip": "X:\\4. Ro\u010Dn\u00EDk\\PRG\\AbsenceTracker\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "RelativeToolTip": "WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:58:12.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [N\u00E1vrh]",
+              "DocumentMoniker": "X:\\4. Ro\u010Dn\u00EDk\\PRG\\AbsenceTracker\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "RelativeDocumentMoniker": "WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs",
+              "ToolTip": "X:\\4. Ro\u010Dn\u00EDk\\PRG\\AbsenceTracker\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs [N\u00E1vrh]",
+              "RelativeToolTip": "WinFormsApp_Epick\u00FD grafick\u00FD formul\u00E1\u0159\\Form1.cs [N\u00E1vrh]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T08:56:39.248Z",
+              "EditorCaption": " [N\u00E1vrh]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
